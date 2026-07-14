@@ -1,0 +1,97 @@
+:root {
+  --box-color-1: #d6e9ff; /* pastel blue */
+  --box-color-2: #ffe9d6; /* pastel peach */
+}
+
+body {
+  font-family: sans-serif;
+  background: #fafafa;
+}
+
+#taskbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+#difficulty-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+#status {
+  margin-left: auto;
+  font-size: 14px;
+  color: #555;
+}
+
+#game-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(9, 42px);
+  grid-template-rows: repeat(9, 42px);
+  width: max-content;
+  border: 2px solid #333;
+}
+
+.cell {
+  width: 42px;
+  height: 42px;
+  text-align: center;
+  font-size: 18px;
+  border: 1px solid #bbb;
+  outline: none;
+  background: transparent; /* let the box color show through */
+}
+
+/* Alternating pastel box colors — checkerboard pattern by 3x3 box */
+.cell.box-tint-a { background-color: var(--box-color-1); }
+.cell.box-tint-b { background-color: var(--box-color-2); }
+
+.cell.given {
+  font-weight: bold;
+  color: #222;
+}
+
+.cell:not(.given) {
+  color: #1a5fb4;
+}
+
+/* Thicker lines every 3rd row/col to show the 3x3 boxes */
+.cell:nth-child(9n+3), .cell:nth-child(9n+6) {
+  border-right: 2px solid #333;
+}
+.cell:nth-child(n+19):nth-child(-n+27),
+.cell:nth-child(n+46):nth-child(-n+54) {
+  border-bottom: 2px solid #333;
+}
+
+#number-pad {
+  display: grid;
+  grid-template-columns: repeat(2, 50px);
+  gap: 6px;
+}
+
+.pad-btn {
+  width: 50px;
+  height: 50px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.pad-btn:hover {
+  background: #f0f0f0;
+}

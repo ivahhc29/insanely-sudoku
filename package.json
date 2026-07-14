@@ -1,0 +1,13 @@
+{
+  "name": "sudoku_project",
+  "version": "1.0.0",
+  "description": "A premium, professional-grade Sudoku web application built completely from scratch using vanilla ES6+ JavaScript, custom CSS3, and HTML5. This project features a custom-built Sudoku engine, a randomized puzzle generator, and an animated visual solver utilizing backtracking search.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
